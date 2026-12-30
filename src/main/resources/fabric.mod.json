@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "fastswap",
+  "version": "1.0.0",
+  "name": "Fast Swap",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.fastswap.FastSwap"] },
+  "mixins": ["fastswap.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}
